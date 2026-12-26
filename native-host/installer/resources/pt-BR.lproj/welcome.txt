@@ -1,0 +1,8 @@
+Este instalador adiciona o programa auxiliar da WhatsANE, que transcreve áudios neste Mac usando o Neural Engine da Apple.
+
+- Ele é instalado só para o seu usuário e ocupa cerca de 620 MB. O modelo de voz já está incluído.
+- Ele funciona somente com a extensão WhatsANE e não envia seus áudios para lugar nenhum.
+- A primeira transcrição pode levar alguns minutos, enquanto o macOS prepara o modelo. As próximas são rápidas.
+- Este programa não é assinado com um certificado da Apple. Instale-o somente se você o baixou da página oficial e se o SHA-256 for igual ao publicado lá.
+
+Para remover, abra Library/Application Support/WhatsANE na sua pasta pessoal e execute uninstall.command.

@@ -1,0 +1,15 @@
+#!/bin/bash
+# Runs as the person installing, never as root. $2 is the folder the payload was installed to.
+set -euo pipefail
+APP_DIR="$2"
+HOST="$APP_DIR/bin/whatsane-host"
+SUPPORT="$(dirname "$APP_DIR")"
+export WHATSANE_CONFIG="$APP_DIR/host.json"
+
+for id in @EXTENSION_IDS@; do "$HOST" allow --extension-id "$id"; done
+"$HOST" adopt --models "$APP_DIR/models" --model "@MODEL@"
+
+"$HOST" register --name "@HOST_NAME@" --directory "$SUPPORT/Google/Chrome/NativeMessagingHosts"
+if [ -d "$SUPPORT/Microsoft Edge" ]; then
+  "$HOST" register --name "@HOST_NAME@" --directory "$SUPPORT/Microsoft Edge/NativeMessagingHosts"
+fi

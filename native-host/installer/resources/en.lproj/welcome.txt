@@ -1,0 +1,8 @@
+This installs the WhatsANE companion program, which transcribes voice notes on this Mac using Apple's Neural Engine.
+
+- It is installed only for your user account and takes about 620 MB. The speech model is included.
+- It works only with the WhatsANE extension, and it does not send your audio anywhere.
+- The first transcription can take a few minutes while macOS prepares the model. The next ones are fast.
+- This program is not signed with an Apple certificate. Install it only if you downloaded it from the official page and its SHA-256 matches the one published there.
+
+To remove it, open Library/Application Support/WhatsANE in your home folder and run uninstall.command.
