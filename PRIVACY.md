@@ -1,4 +1,4 @@
-[English](#whatsane-privacy-policy) · [Português](#politica-de-privacidade-do-whatsane)
+[English](#whatsane-privacy-policy) · [Português](#política-de-privacidade-do-whatsane)
 
 # WhatsANE privacy policy
 
